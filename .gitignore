@@ -1,0 +1,21 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling/IDE
+.vscode/
+.idea/
+
+# Local output files
+connected_servers.csv
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
